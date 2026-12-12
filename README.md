@@ -15,12 +15,10 @@ TeamFlow is a full-stack project management  application built for teams that ne
 [Live Demo](https://team-flow-nine-sigma.vercel.app/)
 
 ## Screenshots
-<img width="1917" height="962" alt="image" src="https://github.com/user-attachments/assets/2db2bdea-9a37-4b45-9c81-7defe5a27016" />
-<img width="1750" height="907" alt="image" src="https://github.com/user-attachments/assets/f86197cb-7ce1-4010-a3ef-14be1c61d837" />
-<img width="1886" height="917" alt="image" src="https://github.com/user-attachments/assets/f7b8af0f-a619-4b48-b43a-558bb0d2dca3" />
+<img width="956" height="505" alt="image" src="https://github.com/user-attachments/assets/84e7ff92-2ce6-4242-a4f7-27c3caee98fb" />
+<img width="957" height="472" alt="image" src="https://github.com/user-attachments/assets/18edddec-a586-4ac0-a6f8-5049614b0fdc" />
 
 
-## Features
 
 - Authentication with Clerk for sign up, login, logout, and protected routes
 - Workspace creation and management
@@ -395,10 +393,6 @@ I also came away with a stronger appreciation for database design in product fea
 - File attachments on tasks
 - Notifications for assignment changes and due dates
 - Staging environment and end-to-end browser automation for release confidence
-
-## Author
-
-**Emmanuel Trevor Magala**
 
 
 
