@@ -10,6 +10,7 @@
 
 TeamFlow is a full-stack project management  application built for teams that need a focused, fast workflow for organizing work. It is inspired by Trello-style boards, but implemented as a modern TypeScript application with a React frontend, an Express API, PostgreSQL persistence, Clerk-based authentication, and a Kanban workflow that supports drag-and-drop task management, collaborative workspaces, and project-based planning.
 
+
 ## Live Demo
 
 [Live Demo](https://team-flow-nine-sigma.vercel.app/)
